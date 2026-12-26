@@ -1,7 +1,7 @@
 # Vanilla Location Markers Restore
 
 Standalone Windows GUI save-game cleaner (C# / .NET Framework 4.8 / WPF) for **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
-
+<img width="1280" height="720" alt="maxresdefault (1)" src="https://github.com/user-attachments/assets/504d5716-98f9-4222-a40f-accd40f4395f" />
 Reverts artificially revealed location question marks (`?`, `EMarkerState::Discovered`) left behind by map-reveal mods (such as *All Locations*) back to their vanilla hidden state (`EMarkerState::Default`), while preserving:
 - 100% of genuinely `Explored` locations
 - Discovered stashes and other non-location map markers (smart location-only filter enabled by default)
