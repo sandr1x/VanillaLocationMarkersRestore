@@ -20,5 +20,6 @@ At runtime, the tool dynamically locates the user's existing local copy in Steam
 No third-party dependencies or NuGet packages are required. Build with the built-in .NET Framework 4.8 MSBuild:
 
 ```powershell
-& "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe" "src\VanillaLocationMarkersRestore.csproj" /p:Configuration=Release /p:Platform=x64 /t:Rebuild
+& "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe" "src\VanillaLocationMarkersRestore.csproj" /p:Configuration=Release /p:Platform=x64 /p:FrameworkPathOverride="C:\Windows\Microsoft.NET\Framework64\v4.0.30319" /t:Rebuild
 ```
+Output binary: `src\bin\x64\Release\VanillaLocationMarkersRestore.exe`
